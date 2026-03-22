@@ -1,23 +1,16 @@
 {
   "name": "transaction-risk-engine",
   "version": "1.0.0",
-  "description": "",
-  "type": "module",
-  "main": "index.js",
+  "description": "Full-stack Fintech Payment Risk Engine",
   "scripts": {
-  "start": "node src/app.js",
-  "dev": "node src/app.js",
-  "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js"
- },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^17.3.1",
-    "express": "^5.2.1"
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "start": "cd backend && npm start",
+    "install:all": "cd backend && npm i && cd ../frontend && npm i"
   },
   "devDependencies": {
-    "jest": "^30.2.0"
+    "concurrently": "^8.2.2"
   }
 }
